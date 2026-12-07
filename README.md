@@ -45,3 +45,19 @@ python make_composition_report.py        # results/composition/composition_repor
   `mass_bins.csv`, `summary.md`, `full_catalogue_report.pdf`.
 
 The 957-star massive sample (`data/massive_wd_sample.csv`) stays a separate result.
+
+## Component 3: method sensitivity (Gaia vs spectroscopic masses)
+
+- `data/spectroscopic/`: SDSS and bright-star spectroscopic DA catalogues and GF21 positions/proper
+  motions, as downloaded from VizieR. Provenance: `data/spectroscopic/README.md`.
+- `method_sensitivity.py`: checks the upper edge of the GF21 mass grid, cross-matches the 957-star and
+  full samples with the spectroscopic catalogues, measures mass offsets, and reruns `mc_sim.run` on the
+  spectroscopic masses against the ideal and component 2 limits.
+- `results/method_sensitivity/`: `grid_edge.csv`, `overlap_counts.csv`, `offsets.csv`, `mc_by_limit.csv`,
+  `pairs_957.csv`, `pairs_full.csv.gz`, `spec_matches_without_gaia_mass.csv`, `matches_all_entries.csv.gz`,
+  `summary.md`, `method_report.pdf`.
+
+```
+python method_sensitivity.py             # ~10 s
+python make_method_report.py             # results/method_sensitivity/method_report.pdf
+```
