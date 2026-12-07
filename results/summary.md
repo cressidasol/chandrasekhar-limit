@@ -20,8 +20,8 @@ Normal(mass, e_mass). Full per-star tables: `mc_results_H.csv` (957 stars),
 
 | frac_above | 100 trials | 10,000 trials (reference) |
 |---|---|---|
-| 0 | 403 | 302 |
-| > 0 and < 0.05 | 195 | 304 |
+| 0 | 403 | 222 |
+| > 0 and < 0.05 | 195 | 384 |
 | 0.05 to < 0.16 | 170 | 174 |
 | 0.16 to < 0.5 | 187 | 177 |
 | >= 0.5 | 2 | 0 |
