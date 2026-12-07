@@ -12,11 +12,25 @@ Chandrasekhar mass limit.
 - `results/`: output tables, `summary.md`, and `mc_report.pdf` (readable report with every star).
 
 ```
-pip install numpy pandas pytest reportlab
+pip install numpy pandas pytest reportlab scipy matplotlib
 python mc_sim.py --atm H                 # limit = 5.836/mu_e^2 with mu_e = 2
 python mc_sim.py --atm He --mu-e 2.15    # e.g. a different composition
 python mc_sim.py --limit 1.38 --band 0.05 --n-trials 1000
 pytest -q
 python make_report.py                    # results/mc_report.pdf
 python fetch_sample.py                   # rebuild the sample from VizieR
+```
+
+## Component 2: composition-dependent limit
+
+- `composition_limit.py`: mass limit per core composition (He, C, CO, O, ONe, Fe) in four
+  steps (ideal, +Coulomb, +GR, +electron capture), then reruns `mc_sim.run` on the sample
+  against each limit.
+- `results/composition/`: `limits.csv`, `mc_by_composition.csv`,
+  `per_star_frac_above_H.csv`, `summary.md`, `composition_report.pdf`.
+
+```
+pip install scipy matplotlib
+python composition_limit.py              # limits + Monte Carlo tables (~15 s)
+python make_composition_report.py        # results/composition/composition_report.pdf
 ```
