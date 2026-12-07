@@ -40,3 +40,11 @@ masses come from poor astrometry.
 
 Values are rounded to 3 decimals (masses) or integers (S/N, Teff).
 Uncertainties are symmetric in the catalogue, so the simulator treats them as Gaussian.
+
+# Full quality-cut catalogue: `gf21_wd_quality.csv`
+
+134,437 stars from the same VizieR table, retrieved 2026-12-07 from vizier.cfa.harvard.edu.
+Cuts: Pwd >= 0.75, parallax_over_error (RPlx) >= 10, RUWE < 1.4, MassH > 0. No mass cut.
+Columns are VizieR names: WDJname, GaiaEDR3, Plx, RPlx, RUWE, Pwd, TeffH, loggH, MassH, e_MassH,
+MassHe, e_MassHe (MassHe blank for 2,585 stars). Every star in `massive_wd_sample.csv` is in this
+file, and their masses agree to within 0.0005 Msun after rounding.

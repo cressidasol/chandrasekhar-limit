@@ -34,3 +34,14 @@ pip install scipy matplotlib
 python composition_limit.py              # limits + Monte Carlo tables (~15 s)
 python make_composition_report.py        # results/composition/composition_report.pdf
 ```
+
+## Full catalogue run (components 1 and 2)
+
+- `data/gf21_wd_quality.csv`: 134,437 white dwarfs from the same Gaia EDR3 catalogue with the
+  mass cut dropped (Pwd >= 0.75, parallax S/N >= 10, RUWE < 1.4).
+- `run_full_catalogue.py`: runs the Monte Carlo against the mu_e = 2 limit and every
+  composition limit in `results/composition/limits.csv`.
+- `results/full_catalogue/`: `per_star.csv.gz` (every star), `mc_by_composition.csv`,
+  `mass_bins.csv`, `summary.md`, `full_catalogue_report.pdf`.
+
+The 957-star massive sample (`data/massive_wd_sample.csv`) stays a separate result.
