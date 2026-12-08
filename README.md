@@ -61,3 +61,24 @@ The 957-star massive sample (`data/massive_wd_sample.csv`) stays a separate resu
 python method_sensitivity.py             # ~10 s
 python make_method_report.py             # results/method_sensitivity/method_report.pdf
 ```
+
+## Uncapped masses (follow-up to component 3)
+
+GF21 publish masses only below 1.4 Msun. `uncapped_mass.py` re-derives masses with cold mass-radius
+relations that have no 1.4 cap (ideal Chandrasekhar, and Coulomb + GR for CO and ONe cores, built with
+`composition_limit.stellar_mass`):
+
+- `gaia`: the radius GF21 measured, R = sqrt(G M / g), through each relation;
+- `spec`: spectroscopic log g through each relation;
+- `direct`: M = g_spec R_gaia^2 / G, no relation.
+
+Each star is drawn 100 times (component 1 Monte Carlo) against each relation's own limit.
+Output and findings: `results/uncapped_mass/` (`summary.md`, `uncapped_report.pdf`).
+
+```
+python uncapped_mass.py                  # ~25 s
+python make_uncapped_report.py           # results/uncapped_mass/uncapped_report.pdf
+```
+
+The 1,579 quality-cut stars with no GF21 parameters still need a fresh photometric fit (Gaia G/BP/RP
+from VizieR plus synthetic DA colours); only the 25 of them with good spectra are covered here.

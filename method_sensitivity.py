@@ -54,24 +54,26 @@ def num(s):
 
 
 def load_spec():
-    """All spectroscopic DA entries in one frame: source, name, ra, dec, type, teff, logg, mass, e_mass."""
+    """All spectroscopic DA entries in one frame: source, name, ra, dec, type, teff, logg, e_logg, mass, e_mass.
+
+    kepler2019 logg is the 3D-corrected value; its e_logg is the 1D fit error (no 3D error is published)."""
     frames = []
     k16 = read_tsv(f"{SPEC}/kepler2016_table6.tsv.gz")
     frames.append(pd.DataFrame(dict(source="kepler2016", name=k16.SDSS, ra=num(k16._RA), dec=num(k16._DE),
-                                    type=k16.SpType, teff=num(k16.Teff), logg=num(k16.logg),
+                                    type=k16.SpType, teff=num(k16.Teff), logg=num(k16.logg), e_logg=num(k16.e_logg),
                                     mass=num(k16.Mass), e_mass=num(k16.e_Mass))))
     k19 = read_tsv(f"{SPEC}/kepler2019_table3.tsv.gz")
     frames.append(pd.DataFrame(dict(source="kepler2019", name=k19.SDSSJ, ra=num(k19._RA), dec=num(k19._DE),
-                                    type=k19.Type, teff=num(k19.Teff3D), logg=num(k19.logg3D),
+                                    type=k19.Type, teff=num(k19.Teff3D), logg=num(k19.logg3D), e_logg=num(k19.e_logg),
                                     mass=num(k19.Mass3D), e_mass=num(k19.e_Mass3D))))
     k21 = read_tsv(f"{SPEC}/kepler2021_table3.tsv.gz")
     ra, dec = sdss_name_to_deg(k21.Name)
     frames.append(pd.DataFrame(dict(source="kepler2021", name=k21.Name, ra=ra, dec=dec, type="DA",
-                                    teff=num(k21.Teff), logg=num(k21.logg), mass=num(k21.Mass),
+                                    teff=num(k21.Teff), logg=num(k21.logg), e_logg=num(k21.e_logg), mass=num(k21.Mass),
                                     e_mass=num(k21.e_Mass))))
     g11 = read_tsv(f"{SPEC}/gianninas2011_table5.tsv.gz")
     frames.append(pd.DataFrame(dict(source="gianninas2011", name="WD " + g11.WD, ra=num(g11._RA), dec=num(g11._DE),
-                                    type=g11.SpT, teff=num(g11.Teff), logg=num(g11.logg), mass=num(g11.Mass),
+                                    type=g11.SpT, teff=num(g11.Teff), logg=num(g11.logg), e_logg=num(g11.e_logg), mass=num(g11.Mass),
                                     e_mass=num(g11.e_Mass))))
     s = pd.concat(frames, ignore_index=True)
     return s[s.type.str.startswith("DA") & (s.e_mass > 0) & s.mass.notna() & s.ra.notna()].reset_index(drop=True)

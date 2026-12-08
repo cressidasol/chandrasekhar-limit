@@ -1,0 +1,24 @@
+method,subset,relation,limit,limit_msun,stars,median_ge_limit,mean_frac_below,mean_frac_near,mean_frac_above,n_frac_above_ge_0p16,n_frac_above_ge_0p5
+gaia,all,ideal,ideal mu_e=2,1.459,134437,0,0.9977,0.0023,0.0,1,0
+gaia,sigma_lnR <= 0.3,ideal,ideal mu_e=2,1.459,118436,0,0.9995,0.0005,0.0,0,0
+spec,all,ideal,ideal mu_e=2,1.459,9470,0,0.9959,0.0041,0.0,0,0
+spec,good,ideal,ideal mu_e=2,1.459,6724,0,0.9988,0.0012,0.0,0,0
+spec,"good, no GF21 mass",ideal,ideal mu_e=2,1.459,25,0,0.92,0.08,0.0,0,0
+gaia,all,ideal,ONe realistic,1.3574,134437,48,0.9885,0.0091,0.0024,557,53
+gaia,sigma_lnR <= 0.3,ideal,ONe realistic,1.3574,118436,7,0.9943,0.0052,0.0005,87,7
+spec,all,ideal,ONe realistic,1.3574,9470,38,0.9876,0.0082,0.0042,66,38
+spec,good,ideal,ONe realistic,1.3574,6724,8,0.9954,0.0034,0.0012,10,8
+spec,"good, no GF21 mass",ideal,ONe realistic,1.3574,25,2,0.92,0.0,0.08,2,2
+gaia,all,CO_GR,CO realistic,1.3815,134437,0,0.9957,0.0041,0.0002,74,0
+gaia,sigma_lnR <= 0.3,CO_GR,CO realistic,1.3815,118436,0,0.9986,0.0014,0.0,0,0
+spec,all,CO_GR,CO realistic,1.3815,9470,0,0.9937,0.0055,0.0008,21,0
+spec,good,CO_GR,CO realistic,1.3815,6724,0,0.998,0.002,0.0,0,0
+spec,"good, no GF21 mass",CO_GR,CO realistic,1.3815,25,0,0.92,0.08,0.0,0,0
+gaia,all,ONe_GR,ONe realistic,1.3574,134437,4,0.9943,0.0051,0.0006,182,4
+gaia,sigma_lnR <= 0.3,ONe_GR,ONe realistic,1.3574,118436,0,0.9979,0.0021,0.0,0,0
+spec,all,ONe_GR,ONe realistic,1.3574,9470,8,0.9919,0.0065,0.0016,36,8
+spec,good,ONe_GR,ONe realistic,1.3574,6724,0,0.9973,0.0027,0.0,0,0
+spec,"good, no GF21 mass",ONe_GR,ONe realistic,1.3574,25,0,0.92,0.08,0.0,0,0
+direct,good,none (g R^2 / G),ideal mu_e=2,1.459,6699,298,0.9242,0.0131,0.0628,711,300
+direct,good,none (g R^2 / G),CO realistic,1.3815,6699,341,0.9114,0.016,0.0726,839,343
+direct,good,none (g R^2 / G),ONe realistic,1.3574,6699,352,0.9068,0.0171,0.0761,889,354

@@ -94,8 +94,9 @@ class EOS:
         return hi * 1.0001
 
 
-def stellar_mass(eos, rho_c, gr=True):
+def stellar_mass(eos, rho_c, gr=True, with_radius=False):
     """Mass (Msun) of the cold star with central density rho_c; Newtonian if gr=False.
+    with_radius=True returns (mass in Msun, radius in cm).
 
     Integrates in z = sqrt(1 + x^2) - 1 (electron Fermi kinetic energy / m_e c^2),
     which falls linearly to the surface, unlike x.
@@ -121,7 +122,8 @@ def stellar_mass(eos, rho_c, gr=True):
     xc, r0 = eos.x_of_rho(rho_c), 1.0
     m0 = 4 / 3 * np.pi * r0**3 * (eos.eps(xc) / C**2 if gr else eos.rho(xc))
     sol = solve_ivp(rhs, (r0, 1e11), [zc, m0], events=surface, rtol=1e-9, atol=[1e-14, 1e20], method="DOP853")
-    return sol.y_events[0][0][1] / MSUN
+    m = sol.y_events[0][0][1] / MSUN
+    return (m, sol.t_events[0][0]) if with_radius else m
 
 
 def max_mass(eos, rho_lo, rho_hi, gr=True, n=40):
