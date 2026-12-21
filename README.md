@@ -82,3 +82,15 @@ python make_uncapped_report.py           # results/uncapped_mass/uncapped_report
 
 The 1,579 quality-cut stars with no GF21 parameters still need a fresh photometric fit (Gaia G/BP/RP
 from VizieR plus synthetic DA colours); only the 25 of them with good spectra are covered here.
+
+## Component 4: rotation-decay timeline check
+
+`rotation_age.py` gives each star a cooling age from its GF21 Teff and mass (Bedard 2020 CO and Camisassa 2019
+ONe tracks, `data/cooling/`) and tests whether Monte Carlo over-limit candidates are younger than mass-matched
+controls. Output: `results/rotation_age/` (`tests.csv`, `ages_957.csv`).
+
+```
+python rotation_age.py                   # ~1 min
+```
+
+Full recheck of all components (2026-12-21): `results/recheck_summary.md`.

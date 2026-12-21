@@ -1,0 +1,29 @@
+sample,cooling_models,strata,candidates,controls,candidates_in_shared_strata,controls_in_shared_strata,median_age_cand_gyr,median_age_ctrl_gyr,frac_young_cand,frac_young_ctrl,median_teff_cand,median_teff_ctrl,mass_clipped_cand,dlog_age_matched,p_cand_younger
+"957, GF21 mass vs CO limit, frac_above >= 0.16",CO,mass,360,597,337,597,0.851,0.9485,0.5333,0.5226,19632.5,17554.0,146,0.0073,0.5852
+"957, GF21 mass vs CO limit, frac_above >= 0.16",CO,mass x plx S/N quartile,360,597,246,461,0.851,0.9485,0.5333,0.5226,19632.5,17554.0,146,-0.0715,0.1165
+"957, GF21 mass vs CO limit, frac_above >= 0.16",ONe,mass,360,597,337,597,0.9696,1.0541,0.5139,0.464,19632.5,17554.0,163,-0.0078,0.5257
+"957, GF21 mass vs CO limit, frac_above >= 0.16",ONe,mass x plx S/N quartile,360,597,246,461,0.9696,1.0541,0.5139,0.464,19632.5,17554.0,163,-0.0803,0.0709
+"957, GF21 mass vs CO limit, frac_above >= 0.5",CO,mass,25,932,25,373,0.869,0.9137,0.52,0.5268,20146.0,17843.0,22,0.1405,0.8455
+"957, GF21 mass vs CO limit, frac_above >= 0.5",CO,mass x plx S/N quartile,25,932,23,155,0.869,0.9137,0.52,0.5268,20146.0,17843.0,22,0.1969,0.8351
+"957, GF21 mass vs CO limit, frac_above >= 0.5",ONe,mass,25,932,25,373,0.9694,1.0313,0.52,0.4818,20146.0,17843.0,23,0.1556,0.8599
+"957, GF21 mass vs CO limit, frac_above >= 0.5",ONe,mass x plx S/N quartile,25,932,23,155,0.9694,1.0313,0.52,0.4818,20146.0,17843.0,23,0.2564,0.8357
+"957, GF21 mass vs ONe limit, frac_above >= 0.16",CO,mass,457,500,405,500,0.869,0.9472,0.5252,0.528,19090.0,17568.5,165,-0.0816,0.0401
+"957, GF21 mass vs ONe limit, frac_above >= 0.16",CO,mass x plx S/N quartile,457,500,323,418,0.869,0.9472,0.5252,0.528,19090.0,17568.5,165,-0.098,0.034
+"957, GF21 mass vs ONe limit, frac_above >= 0.16",ONe,mass,457,500,405,500,0.9765,1.0531,0.5055,0.462,19090.0,17568.5,186,-0.0864,0.0102
+"957, GF21 mass vs ONe limit, frac_above >= 0.16",ONe,mass x plx S/N quartile,457,500,323,418,0.9765,1.0531,0.5055,0.462,19090.0,17568.5,186,-0.1068,0.0086
+"957, GF21 mass vs ONe limit, frac_above >= 0.5",CO,mass,45,912,45,353,0.7621,0.9262,0.5778,0.5241,21419.0,17819.0,40,0.2171,0.9269
+"957, GF21 mass vs ONe limit, frac_above >= 0.5",CO,mass x plx S/N quartile,45,912,39,183,0.7621,0.9262,0.5778,0.5241,21419.0,17819.0,40,0.1269,0.8285
+"957, GF21 mass vs ONe limit, frac_above >= 0.5",ONe,mass,45,912,45,353,0.8785,1.0359,0.5778,0.4781,21419.0,17819.0,41,0.2445,0.938
+"957, GF21 mass vs ONe limit, frac_above >= 0.5",ONe,mass x plx S/N quartile,45,912,39,183,0.8785,1.0359,0.5778,0.4781,21419.0,17819.0,41,0.1474,0.8379
+"full (M >= 1.0), uncapped ONe_GR, frac_above >= 0.16",CO,mass,182,5703,182,3673,0.8607,1.6735,0.511,0.3363,19131.86,11827.54,98,0.0563,0.8205
+"full (M >= 1.0), uncapped ONe_GR, frac_above >= 0.16",CO,mass x plx S/N quartile,182,5703,142,1454,0.8607,1.6735,0.511,0.3363,19131.86,11827.54,98,-0.0626,0.193
+"full (M >= 1.0), uncapped ONe_GR, frac_above >= 0.16",ONe,mass,182,5703,182,3673,0.966,1.692,0.5055,0.2921,19131.86,11827.54,114,0.0501,0.7978
+"full (M >= 1.0), uncapped ONe_GR, frac_above >= 0.16",ONe,mass x plx S/N quartile,182,5703,142,1454,0.966,1.692,0.5055,0.2921,19131.86,11827.54,114,-0.0724,0.1404
+"clean (M >= 1.0, sigma_lnR <= 0.3), uncapped ONe_GR, frac_above > 0",CO,mass,76,3911,75,1642,1.2671,1.3729,0.4474,0.3897,15960.3,12793.9,28,0.0811,0.8645
+"clean (M >= 1.0, sigma_lnR <= 0.3), uncapped ONe_GR, frac_above > 0",CO,mass x plx S/N quartile,76,3911,72,668,1.2671,1.3729,0.4474,0.3897,15960.3,12793.9,28,0.051,0.7643
+"clean (M >= 1.0, sigma_lnR <= 0.3), uncapped ONe_GR, frac_above > 0",ONe,mass,76,3911,75,1642,1.3067,1.4538,0.4342,0.3304,15960.3,12793.9,32,0.0612,0.8144
+"clean (M >= 1.0, sigma_lnR <= 0.3), uncapped ONe_GR, frac_above > 0",ONe,mass x plx S/N quartile,76,3911,72,668,1.3067,1.4538,0.4342,0.3304,15960.3,12793.9,32,0.0338,0.6986
+"clean (M >= 1.0, sigma_lnR <= 0.3), ideal vs ONe limit, frac_above >= 0.16",CO,mass,87,3900,77,488,0.869,1.3786,0.5402,0.3874,20146.09,12764.02,50,0.1253,0.7991
+"clean (M >= 1.0, sigma_lnR <= 0.3), ideal vs ONe limit, frac_above >= 0.16",CO,mass x plx S/N quartile,87,3900,60,156,0.869,1.3786,0.5402,0.3874,20146.09,12764.02,50,0.1149,0.769
+"clean (M >= 1.0, sigma_lnR <= 0.3), ideal vs ONe limit, frac_above >= 0.16",ONe,mass,87,3900,77,488,0.9694,1.4598,0.5057,0.3285,20146.09,12764.02,57,0.1113,0.7832
+"clean (M >= 1.0, sigma_lnR <= 0.3), ideal vs ONe limit, frac_above >= 0.16",ONe,mass x plx S/N quartile,87,3900,60,156,0.9694,1.4598,0.5057,0.3285,20146.09,12764.02,57,0.0989,0.7423
